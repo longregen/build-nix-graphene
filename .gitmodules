@@ -1,3 +1,45 @@
 [submodule "robotnix"]
 	path = robotnix
 	url = git+ssh://gitea/mirrors/robotnix
+[submodule "custom-build/apks/aegis/src"]
+	path = custom-build/apks/aegis/src
+	url = https://github.com/beemdevelopment/Aegis
+[submodule "custom-build/apks/antennapod/src"]
+	path = custom-build/apks/antennapod/src
+	url = https://github.com/AntennaPod/AntennaPod
+[submodule "custom-build/apks/bitwarden/src"]
+	path = custom-build/apks/bitwarden/src
+	url = https://github.com/bitwarden/android
+[submodule "custom-build/apks/fossify-calendar/src"]
+	path = custom-build/apks/fossify-calendar/src
+	url = https://github.com/FossifyOrg/Calendar
+[submodule "custom-build/apks/fossify-contacts/src"]
+	path = custom-build/apks/fossify-contacts/src
+	url = https://github.com/FossifyOrg/Contacts
+[submodule "custom-build/apks/fossify-files/src"]
+	path = custom-build/apks/fossify-files/src
+	url = https://github.com/FossifyOrg/File-Manager
+[submodule "custom-build/apks/fossify-gallery/src"]
+	path = custom-build/apks/fossify-gallery/src
+	url = https://github.com/FossifyOrg/Gallery
+[submodule "custom-build/apks/comaps/src"]
+	path = custom-build/apks/comaps/src
+	url = https://github.com/comaps/comaps
+[submodule "custom-build/apks/logseq/src"]
+	path = custom-build/apks/logseq/src
+	url = https://github.com/logseq/logseq
+[submodule "custom-build/apks/ironfox/src"]
+	path = custom-build/apks/ironfox/src
+	url = https://github.com/ironfox-oss/IronFox
+[submodule "custom-build/apks/syncthing-fork/src"]
+	path = custom-build/apks/syncthing-fork/src
+	url = https://github.com/researchxxl/syncthing-android
+[submodule "custom-build/apks/tailscale/src"]
+	path = custom-build/apks/tailscale/src
+	url = https://github.com/tailscale/tailscale-android
+[submodule "custom-build/apks/futo-keyboard/src"]
+	path = custom-build/apks/futo-keyboard/src
+	url = https://github.com/futo-org/android-keyboard
+[submodule "custom-build/apks/molly/src"]
+	path = custom-build/apks/molly/src
+	url = https://github.com/mollyim/mollyim-android
