@@ -34,12 +34,12 @@ buildGradlePackage {
   inherit version;
 
   # Fetch from GitHub with submodules
-  # Using latest commit from main branch that matches our gradle.lock (AGP 8.13.1)
+  # Using nel0x fork (independent maintenance of Syncthing-Android)
   src = fetchFromGitHub {
-    owner = "researchxxl";
+    owner = "nel0x";
     repo = "syncthing-android";
-    rev = "7cdd3a6db3814d5a7eb0d5d2dd44cccdc4a90a1e";  # Latest with AGP 8.13.1
-    hash = "sha256-pYy2FdbWsbES/hbu40O2vPXNRVras75GSutj7/he2pI=";
+    rev = "408c9afd5f0fb914e08eaa405aaf322efa3e348f";
+    hash = "sha256-4vDc3otYsgX82MCbHSdmmw7HRm7UzDuWw7oyAQEm+8I=";
     fetchSubmodules = true;  # Include syncthing submodule
   };
   lockFile = ./gradle.lock;
@@ -119,9 +119,9 @@ EOF
   '';
 
   meta = with lib; {
-    description = "A fork of Syncthing-Android with additional features" +
+    description = "Syncthing-Android (nel0x independent maintenance)" +
       (if hasNativeLibs then "" else " (without native syncthing binary - will crash!)");
-    homepage = "https://github.com/catfriend1/syncthing-android";
+    homepage = "https://github.com/nel0x/syncthing-android";
     license = licenses.mpl20;
     platforms = platforms.all;
   };
